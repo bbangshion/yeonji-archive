@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T23:54:21.814Z",
+  "checkedAt": "2026-12-15T07:49:19.686Z",
   "memberId": "S12",
   "coverage": "partial — public/authorized sources only; not all Instagram hashtag posts",
   "queryTags": [
@@ -10,8 +10,9 @@
   ],
   "metaApiMode": "meta-official-and-hashtag-recent-partial",
   "metaApiErrors": [
-    "연지: Graph API HTTP 400: {\"error\":{\"message\":\"(#100) Please read documentation for supported fields.\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1YzFcra2XfAEhTI1YC09gk\"}}",
-    "YeonJi: Graph API HTTP 400: {\"error\":{\"message\":\"(#100) Please read documentation for supported fields.\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AL2ZDQ7Du_-zhivwDx5ayQD\"}}"
+    "연지: Graph API HTTP 400: {\"error\":{\"message\":\"(#100) Please read documentation for supported fields.\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"AsjLLsAQEXHcQxpRLUNc7lc\"}}",
+    "곽연지: Graph API HTTP 400: {\"error\":{\"message\":\"(#100) Please read documentation for supported fields.\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6tIxr7HWD2GCwXaeu9a4Rz\"}}",
+    "YeonJi: Graph API HTTP 400: {\"error\":{\"message\":\"(#100) Please read documentation for supported fields.\",\"code\":100,\"type\":\"OAuthException\",\"fbtrace_id\":\"A7xz0Cxb4ckfGXeTapoRwsp\"}}"
   ],
   "registeredPhotos": 423,
   "photosByYear": {
@@ -20,11 +21,11 @@
     "2026": 2
   },
   "newestDate": "2026-11-19",
-  "candidates": 6,
-  "candidatesWithImage": 6,
+  "candidates": 8,
+  "candidatesWithImage": 8,
   "candidatesWithoutImage": 0,
   "added": 0,
   "dupes": 0,
-  "pending": 6,
+  "pending": 8,
   "invalid": 0
 }
